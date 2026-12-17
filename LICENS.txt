@@ -1,0 +1,3 @@
+Copyright © 2026 Mads Helles. Alle rettigheder forbeholdes. Programmet må hentes og bruges gratis til personligt brug. Det må ikke videresælges, ændres eller dekompileres. Programmet leveres som det er, uden garanti.
+
+Tredjepartskomponenter er underlagt deres egne licensvilkår. Se TREDJEPARTSLICENSER i downloadpakken.
