@@ -4,7 +4,7 @@ Jobhunter er en Windows-app, der hjælper dig med at skrive en målrettet jobans
 
 ## Hent og installér
 
-Åbn [den nyeste udgivelse](https://github.com/madsbsmail/Jobhunter-download/releases/latest), og hent ZIP-filen under **Assets**. Pak den ud, læs `LÆS-MIG.txt`, og start installationsfilen. Pakken indeholder fiktivt demomateriale, som du kan bruge til at prøve appen.
+Åbn [den nyeste udgivelse](https://github.com/madsbsmail/Jobhunter-download/releases), og hent ZIP-filen under **Assets**. Pak den ud, læs `LÆS-MIG.txt`, og start installationsfilen. Pakken indeholder fiktivt demomateriale, som du kan bruge til at prøve appen.
 
 Dette er en tidlig testversion. Kontrollér altid indhold og fakta i ansøgningen, inden du sender den.
 
